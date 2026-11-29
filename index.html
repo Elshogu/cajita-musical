@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>nuestra cajita ♥</title>
+  <meta name="theme-color" content="#0c0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'%3E%3Cpath d='M10 17C2 11 0 7 0 4.8 0 2 2.2 0 5 0c2 0 3.8 1.2 5 3 1.2-1.8 3-3 5-3 2.8 0 5 2 5 4.8C20 7 18 11 10 17z' fill='%23b794e6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bloqueado">
+
+  <!-- ============ INTRO: VIDEO ============ -->
+  <div id="intro" class="intro">
+    <p class="intro-txt">antes que nada...<br><span>mira esto</span></p>
+    <div class="marco-video">
+      <span class="cinta c1"></span><span class="cinta c2"></span>
+      <video id="video" playsinline preload="auto"></video>
+      <button id="playVideo" class="btn-play" aria-label="Reproducir video">
+        <svg viewBox="0 0 40 40"><path d="M14 10 L31 20 L14 30 Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      </button>
+      <p id="sinVideo" class="sin-video" hidden>(aquí va nuestro video)</p>
+    </div>
+    <button id="saltar" class="saltar">ya, bájame a la cajita ↓</button>
+  </div>
+
+  <div id="capa" class="capa" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============ 01 LA CAJITA ============ -->
+    <header id="cajita" class="portada">
+      <h1><span class="para">para</span><span data-ella></span></h1>
+      <p class="meses">feliz <b data-meses></b></p>
+
+      <div class="escena">
+        <button id="caja" class="caja" aria-label="Abrir la cajita musical">
+          <span class="brillo"></span>
+          <span class="figura">
+            <span class="palito"></span>
+            <svg viewBox="0 0 20 18"><path d="M10 17C2 11 0 7 0 4.8 0 2 2.2 0 5 0c2 0 3.8 1.2 5 3 1.2-1.8 3-3 5-3 2.8 0 5 2 5 4.8C20 7 18 11 10 17z" fill="#b794e6" stroke="#cfa64a" stroke-width="1"/></svg>
+          </span>
+          <span class="cuerpo"><span class="manivela"></span></span>
+          <span class="candado"><svg viewBox="0 0 20 18"><path d="M10 17C2 11 0 7 0 4.8 0 2 2.2 0 5 0c2 0 3.8 1.2 5 3 1.2-1.8 3-3 5-3 2.8 0 5 2 5 4.8C20 7 18 11 10 17z" fill="#cfa64a"/></svg></span>
+          <span class="tapa"></span>
+        </button>
+        <p id="tocaHint" class="toca">
+          <svg viewBox="0 0 60 40"><path d="M54 6 C 38 2, 18 8, 12 30 M12 30 l-4 -9 M12 30 l9 -4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          tócala
+        </p>
+      </div>
+      <p id="sonandoTxt" class="sonando-txt">&nbsp;</p>
+      <button id="playPausa" class="play-pausa">▶ play</button>
+      <p class="baja">sigue bajando, la canción sigue sonando ↓</p>
+    </header>
+
+    <div class="divisor"></div>
+
+    <!-- ============ 04 DIBUJO ============ -->
+    <section id="dibujo-sec">
+      <p class="pista-n">pista 01</p>
+      <h2>nosotros</h2>
+      <figure class="hoja">
+        <span class="cinta c1"></span><span class="cinta c2"></span>
+        <img class="dibujo-img" src="spideylove.png" alt="Spider-Man y ella en el cine, rodeados de corazones">
+        <figcaption id="spideyTxt"></figcaption>
+      </figure>
+    </section>
+
+    <div class="divisor"></div>
+
+    <!-- ============ 05 RAZONES ============ -->
+    <section id="razones-sec">
+      <p class="pista-n">pista 02</p>
+      <h2>¿por qué te quiero?</h2>
+      <p class="pica">pícale aquí, cuantas veces quieras ↓</p>
+      <button id="razonBtn" class="razon-btn">Dime una razón ♥</button>
+      <div id="razon" class="razon" aria-live="polite"></div>
+    </section>
+
+    <div class="divisor"></div>
+
+    <!-- ============ 06 CARTA ============ -->
+    <section id="carta-sec">
+      <p class="pista-n">pista 03</p>
+      <h2>te escribí algo</h2>
+      <button id="sobre" class="sobre" aria-label="Abrir carta">
+        <span class="sobre-tapa"></span>
+        <span class="sello">♥</span>
+        <span class="sobre-txt">para <span data-ella></span></span>
+      </button>
+      <article id="carta" class="carta" hidden>
+        <span class="cinta c1"></span>
+        <p class="saludo" id="cartaSaludo"></p>
+        <div id="cartaTexto"></div>
+        <p class="despedida" id="cartaDespedida"></p>
+        <p class="firma" id="cartaFirma"></p>
+      </article>
+    </section>
+  </main>
+
+  <button id="mini" class="mini" aria-label="Pausar o seguir música">
+    <span class="ondas"><i></i><i></i><i></i><i></i></span>
+    <span id="miniTxt">pausa</span>
+  </button>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
